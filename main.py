@@ -5,7 +5,7 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="@Aishu123",
+    password="Your_password",
     database="expense_tracker"
 )
 
